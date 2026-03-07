@@ -1,0 +1,34 @@
+Program Compiles and Runs
+Performance levels:	Score:
+Yes	5
+Program compiles and runs without error.
+Not developed	0
+Program does not compile or crashes at runtime.
+Website Heading
+Performance levels:	Score:
+Yes	5
+Website has a heading that describes what the site is.
+No	0
+Website is missing the heading that describes what the site is.
+Website Lists Out School Info
+Performance levels:	Score:
+Yes	25
+The website lists out the information (Name, Mascot, and Location) for all the schools on the list.
+Partial	12.5
+The website does not list out all the schools or has other issues in the presentation of the information.
+No	0
+App does not list out the info for the schools.
+Program Has At Least 3 Components
+Performance levels:	Score:
+Yes	10
+The program uses at least three components that are used in the App() function.
+No	0
+The program has fewer than three components.
+Code is Clean
+Performance levels:	Score:
+Yes	5
+The code is easy to read (good commenting, line breaks, indentation, etc.)
+Partial	2.5
+The code has some readability issues.
+No	0
+The code is difficult to read.
